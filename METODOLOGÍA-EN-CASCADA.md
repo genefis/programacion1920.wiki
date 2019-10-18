@@ -20,6 +20,8 @@ Es la fase en donde se realizan los algoritmos necesarios para el cumplimiento d
 **Codificación**
 Es la fase en donde se implementa el código fuente, haciendo uso de prototipos así como de pruebas y ensayos para corregir errores. Dependiendo del lenguaje de programación y su versión se crean las bibliotecas y componentes reutilizables dentro del mismo proyecto para hacer que la programación sea un proceso mucho más rápido.
 
+https://cdn.pixabay.com/photo/2018/04/20/21/10/code-3337044_960_720.jpg
+
 
 **Verificación**
 Es la fase en donde el usuario final ejecuta el sistema, para ello el o los programadores ya realizaron exhaustivas pruebas para comprobar que el sistema no falle.
