@@ -13,7 +13,9 @@ Se descompone y organiza el sistema en elementos que puedan elaborarse por separ
 
 **Diseño del Programa**
 Es la fase en donde se realizan los algoritmos necesarios para el cumplimiento de los requerimientos del usuario así como también los análisis necesarios para saber que herramientas usar en la etapa de Codificación.
+
 ![c](http://maximilianocortez.blogspot.es/cache/media/files/01/121/675/2016/04/dise-o-de-sist.jpg)
+
 
 **Codificación**
 Es la fase en donde se implementa el código fuente, haciendo uso de prototipos así como de pruebas y ensayos para corregir errores. Dependiendo del lenguaje de programación y su versión se crean las bibliotecas y componentes reutilizables dentro del mismo proyecto para hacer que la programación sea un proceso mucho más rápido.
