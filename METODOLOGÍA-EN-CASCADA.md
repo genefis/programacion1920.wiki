@@ -5,6 +5,7 @@ Fases del Modelo en Cascada
 
 **Análisis de requisitos**
 En esta fase se analizan las necesidades de los usuarios finales del software para determinar qué objetivos debe cubrir.  Es importante señalar que en esta etapa se debe consensuar todo lo que se requiere del sistema y será aquello lo que seguirá en las siguientes etapas, no pudiéndose requerir nuevos resultados a mitad del proceso de elaboración del software.
+http://aqiqc.quimican.es/wp-content/uploads/2017/07/requisitos.jpg
 
 **Diseño del Sistema**
 Se descompone y organiza el sistema en elementos que puedan elaborarse por separado, aprovechando las ventajas del desarrollo en equipo. Es conveniente distinguir entre diseño de alto nivel o arquitectónico y diseño detallado. El primero de ellos tiene como objetivo definir la estructura de la solución (una vez que la fase de análisis ha descrito el problema) identificando grandes módulos (conjuntos de funciones que van a estar asociadas) y sus relaciones. Con ello se define la arquitectura de la solución elegida. El segundo define los algoritmos empleados y la organización del código para comenzar la implementación.
