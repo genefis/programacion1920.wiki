@@ -26,4 +26,4 @@ Tipos de Mantenimiento:
 * Mantenimiento Preventivo y Perfectivo
 * Mantenimiento Correctivo
 * Mantenimiento Evolutivo
-
+![](https://dev-res.thumbr.io/libraries/14/04/09/lib/1533172648445_1.jpg?size=854x493s&ext=jpg)
