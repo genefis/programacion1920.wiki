@@ -2,6 +2,7 @@
 ## Fases del Modelo
 
 Fases del Modelo en Cascada
+
 **Análisis de requisitos**
 En esta fase se analizan las necesidades de los usuarios finales del software para determinar qué objetivos debe cubrir.  Es importante señalar que en esta etapa se debe consensuar todo lo que se requiere del sistema y será aquello lo que seguirá en las siguientes etapas, no pudiéndose requerir nuevos resultados a mitad del proceso de elaboración del software.
 
