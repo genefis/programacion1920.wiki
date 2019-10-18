@@ -26,6 +26,7 @@ Es la fase en donde se implementa el código fuente, haciendo uso de prototipos 
 **Verificación**
 Es la fase en donde el usuario final ejecuta el sistema, para ello el o los programadores ya realizaron exhaustivas pruebas para comprobar que el sistema no falle.
 ![c](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsEgfZiF5dKyhh3iVqaTod9m09wQuAIym8nDDLMoYbfYuEAYIo)
+
 **Mantenimiento**
 Una de las etapas mas criticas, ya que se destina un 75% de los recursos, es el mantenimiento del Software ya que al utilizarlo como usuario final puede ser que no cumpla con todas nuestras expectativas.
 Tipos de Mantenimiento:
